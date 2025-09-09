@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+target/
+*.jar
+.vscode/
+.idea/
+*.iml
+.DS_Store
+docker-compose.override.yml
